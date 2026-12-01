@@ -124,6 +124,7 @@
 
 ## Retrieval & conflict handling
 - Surface conflicts: when code in main disagrees with a Slack thread, show the agent both and weight by source authority. Code-vs-docs needs a ranking skill, since the agent will build a theory from code that contradicts the doc [Unblocked](https://www.youtube.com/watch?v=BiG2ssibKGc) [DemandContext-Raj](https://www.youtube.com/watch?v=_QAVExf_1uw) (2026-05)
+- **Every connector is another way to choose wrong**: "how many watched?" → analytics 12.4M (card average) vs transactional ~17M (peak), both correct; the agent gave ONE confident answer. Fallback: label both. Routing order is empirical — they flipped to transactional-first [Netflix-Shrivastava](https://www.youtube.com/watch?v=CPFzXqnxIfk) (2026-11)
 - Don't cache "good answers" for latency — a correct answer goes stale on a ~24h clock as the system changes, so you start confidently serving lies [Unblocked](https://www.youtube.com/watch?v=BiG2ssibKGc) (2026-05)
 - 80/20 data sources (SRE): Slack, code and logs get you far; treat code/infra as the always-current source of truth and work *backward from what's true today* to history — Slack/docs carry unverifiable staleness [MLOps-Sandboxing](https://podcasters.spotify.com/pod/show/mlops/episodes/Sandboxing--Agent-Harnesses--and-Agent-Teamwork-e3kts75) (2026-06)
 
