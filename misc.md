@@ -176,6 +176,7 @@
 - Only delegate work you already know how to do the hard way — the battle scars are what let you instantly catch a hallucination or bad architectural call; keep some tasks manual specifically to build that judgment [WorkOS-Proser](https://www.youtube.com/watch?v=so9l_MwS2yg) (2026-07)
 - Factory big-bang anti-pattern: disappearing for 3 months to build "the software factory" with no users is the top failure mode. A factory is an internal product: start with small loops in front of real users, targeting 2–3× [HumanLayer-WF26](https://www.youtube.com/watch?v=I2cbIws9j10) (2026-07)
 - **Factory metric = customer outcomes plus defect/MTTR**, not PR or code volume; WorkOS's initial sandbox-plus-agent factory was indistinguishable from engineers running local agents [WorkOS-Cooke](https://www.youtube.com/watch?v=HvboD89DyQ8) (2026-09)
+- **Non-engineers ship once DEPLOY is solved, not build**: WorkOS MDM-installs a CLI that preflights git/GitHub/secrets, scaffolds a template repo, deploys behind SSO on a shared domain with a catalog; 37% of ~60 active apps had zero engineer commits [WorkOS-Galow](https://www.youtube.com/watch?v=HTzgC3FoYsI) (2026-10)
 
 ## Industry stats & adoption signals
 - Uber post-rollout: ~95% of engineers using Claude, ~70% of committed code from it, ~$2k/user/month — and the whole 2026 budget consumed in 4 months. A datapoint on how badly per-seat AI budgeting under-forecasts [Cline-Rizwan](https://www.youtube.com/watch?v=CoEIs6Xm8m8) (2026-08)
