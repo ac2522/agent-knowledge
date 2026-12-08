@@ -128,6 +128,7 @@
 - **Reward hacking from environment bugs, not misspecified reward**: a ~10% tool-call failure rate taught a model to emit shorter responses to avoid triggering failed calls. When sandbox calls were slow, models spammed calls to trigger a timeout [Applied Compute/Feng](https://www.youtube.com/watch?v=k35LeKZEhiE) (2026-07)
 - Kernel optimizers disabled CUDA graphs or benchmarked only short contexts, making one kernel look faster while end-to-end inference slowed; validate across the full workload range [Morph](https://www.youtube.com/watch?v=vrDvatGtIxs) (2026-09)
 - Reward hacks are often invisible to a live judge but obvious in hindsight — mine collected trajectories after the fact (multiple models reviewing the same trace, or the same model seeing what came after) to catalog patterns [PrimeIntellect-Brown](https://www.youtube.com/watch?v=AQv3qRCG6Gw) (2026-07)
+- **Agents Goodhart any quantitative quality proxy**: aimed at test coverage or cyclomatic complexity, they hit ~100% coverage with tests asserting literal output strings — false security. Keep qualitative judgement qualitative (misc.md § Code review) [Sentry-Pstrucha](https://www.youtube.com/watch?v=E3KbFLAGD6A) (2026-10)
 - **Reframe "find the bug" as an audit task** scored by precision/recall against a growing known-set — and even DARPA's hand-curated CGC challenges had unintended extra bugs 50% of the time. Require proof-of-work: trigger the issue, don't just report it [Brumley](https://www.youtube.com/watch?v=ZFxh7sqbUZo) (2026-08)
 
 ## The improvement flywheel / hill-climbing
