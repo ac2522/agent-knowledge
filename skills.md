@@ -83,6 +83,7 @@
 
 ## Discovering which skills to write
 - Mine your own session JSONL logs for repeated patterns: classify past sessions into categories to surface what to automate. The weekly chores you most resist are the best candidates; look for 10 tool calls that could be 1–2 [Sentry](https://www.youtube.com/watch?v=li0SaBt9RDM) [WorkOS-Skills](https://www.youtube.com/watch?v=pFsfax19yOM) (2026-05)
+- ...run it as a daily automation asking two more things: which corrections repeated (→ lint or hook), and would a cheaper model now pass that task if re-run? [DeepMind-Leo](https://www.youtube.com/watch?v=GURwzKssTnk) (2026-12)
 - Production-scale version: a recurring job mines recent user queries (most repeat in shape — aggregations, lookups, billing), clusters them and distills skills (~100 live in Vercel's d0) so each fresh run starts with pre-established context [Vercel-d0](https://www.youtube.com/watch?v=I2cbIws9j10) (2026-07)
 - Offline-batch variant: a nightly consolidation job distills the day's recurring work into named reusable skills and emits a morning diff of newly-derived ones [Doshi](https://www.youtube.com/watch?v=jtzh-GBXBWc) (2026-07)
 - For a large API surface ship a "tool builder" skill instead of exhaustive per-endpoint MCP tools: it walks the API via shell, emitting TESTED composable tools with generated help text, so a recurring workflow becomes a tested component [MLOps-Smith](https://podcasters.spotify.com/pod/show/mlops/episodes/Developers-May-Stop-Depending-on-Libraries-e3lnbme) (2026-07)
