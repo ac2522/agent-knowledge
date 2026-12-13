@@ -11,10 +11,10 @@ The aim is to capture the *frontier* of agentic-coding practice: the parts that 
 | File | Topic | Entries |
 |------|-------|--------:|
 | [`archive.md`](archive.md) | Archive | 11 |
-| [`evals.md`](evals.md) | Evals | 177 |
-| [`harnesses.md`](harnesses.md) | Harnesses | 281 |
-| [`misc.md`](misc.md) | Misc | 155 |
-| [`skills.md`](skills.md) | Skills | 120 |
+| [`evals.md`](evals.md) | Evals | 167 |
+| [`harnesses.md`](harnesses.md) | Harnesses | 246 |
+| [`misc.md`](misc.md) | Misc | 146 |
+| [`skills.md`](skills.md) | Skills | 116 |
 
 ## How to read an entry
 
