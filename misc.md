@@ -176,6 +176,7 @@
 - **Mark AI-generated vs human-written text** in PR descriptions, Slack and docs so readers know how much scrutiny to spend. Motivating failure: an unmarked AI-written analysis sent to a senior skeptic read as disrespectful slop [Figma-Blum](https://www.youtube.com/watch?v=5Bn0xro2ol8) (2026-08)
 - Factory big-bang anti-pattern: disappearing for 3 months to build "the software factory" with no users is the top failure mode. A factory is an internal product: start with small loops in front of real users, targeting 2–3× [HumanLayer-WF26](https://www.youtube.com/watch?v=I2cbIws9j10) (2026-07)
 - **Factory metric = customer outcomes plus defect/MTTR**, not PR or code volume; WorkOS's initial sandbox-plus-agent factory was indistinguishable from engineers running local agents [WorkOS-Cooke](https://www.youtube.com/watch?v=HvboD89DyQ8) (2026-09)
+- Multiplayer factories spawn new ticket classes, "agent incidents" and ownerless factory-maintenance tickets, plus higher CI spend. Tessl staffs a factory platform team that owns context, skills and agent versions and runs nightly staleness sweeps [Tessl-Debois](https://www.youtube.com/watch?v=jff02Et8VvA) (2026-12)
 - **Non-engineers ship once DEPLOY is solved, not build**: WorkOS MDM-installs a CLI that preflights git/GitHub/secrets, scaffolds a template repo, deploys behind SSO on a shared domain with a catalog; 37% of ~60 active apps had zero engineer commits [WorkOS-Galow](https://www.youtube.com/watch?v=HTzgC3FoYsI) (2026-10)
 
 ## Industry stats & adoption signals
