@@ -4,17 +4,23 @@ A continuously-curated, public knowledge base on **building and using coding age
 
 The aim is to capture the *frontier* of agentic-coding practice: the parts that are too new or too practitioner-specific to be baked into a model's training data. Every claim links back to the talk or article it came from. Entries are added daily and pruned weekly so the base stays current rather than just growing.
 
-> Auto-generated and auto-updated. Last refreshed: **2026-12-15**.
+> Auto-generated and auto-updated. Last refreshed: **2026-12-16**.
 
 ## Topics
 
 | File | Topic | Entries |
 |------|-------|--------:|
 | [`archive.md`](archive.md) | Archive | 11 |
-| [`evals.md`](evals.md) | Evals | 168 |
-| [`harnesses.md`](harnesses.md) | Harnesses | 247 |
-| [`misc.md`](misc.md) | Misc | 147 |
-| [`skills.md`](skills.md) | Skills | 120 |
+| [`context.md`](context.md) | Agent context | 96 |
+| [`enterprise-memory.md`](enterprise-memory.md) | Ontology & enterprise memory | 71 |
+| [`enterprise.md`](enterprise.md) | Enterprise | 120 |
+| [`evals.md`](evals.md) | Evals | 161 |
+| [`harnesses.md`](harnesses.md) | Harnesses | 148 |
+| [`misc.md`](misc.md) | Misc | 56 |
+| [`prs-and-specs.md`](prs-and-specs.md) | PRs, plans & specs | 59 |
+| [`security.md`](security.md) | Security | 82 |
+| [`skills.md`](skills.md) | Skills | 105 |
+| [`software-factories.md`](software-factories.md) | Software factories | 124 |
 
 ## How to read an entry
 
