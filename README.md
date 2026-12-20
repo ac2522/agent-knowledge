@@ -13,14 +13,14 @@ The aim is to capture the *frontier* of agentic-coding practice: the parts that 
 | [`archive.md`](archive.md) | Archive | 11 |
 | [`context.md`](context.md) | Agent context | 97 |
 | [`enterprise-memory.md`](enterprise-memory.md) | Ontology & enterprise memory | 71 |
-| [`enterprise.md`](enterprise.md) | Enterprise | 123 |
+| [`enterprise.md`](enterprise.md) | Enterprise | 118 |
 | [`evals.md`](evals.md) | Evals | 164 |
-| [`harnesses.md`](harnesses.md) | Harnesses | 155 |
+| [`harnesses.md`](harnesses.md) | Harnesses | 154 |
 | [`misc.md`](misc.md) | Misc | 56 |
 | [`prs-and-specs.md`](prs-and-specs.md) | PRs, plans & specs | 59 |
 | [`security.md`](security.md) | Security | 83 |
-| [`skills.md`](skills.md) | Skills | 106 |
-| [`software-factories.md`](software-factories.md) | Software factories | 124 |
+| [`skills.md`](skills.md) | Skills | 105 |
+| [`software-factories.md`](software-factories.md) | Software factories | 118 |
 
 ## How to read an entry
 
