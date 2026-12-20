@@ -4,7 +4,7 @@ A continuously-curated, public knowledge base on **building and using coding age
 
 The aim is to capture the *frontier* of agentic-coding practice: the parts that are too new or too practitioner-specific to be baked into a model's training data. Every claim links back to the talk or article it came from. Entries are added daily and pruned weekly so the base stays current rather than just growing.
 
-> Auto-generated and auto-updated. Last refreshed: **2026-12-19**.
+> Auto-generated and auto-updated. Last refreshed: **2026-12-20**.
 
 ## Topics
 
@@ -15,7 +15,7 @@ The aim is to capture the *frontier* of agentic-coding practice: the parts that 
 | [`enterprise-memory.md`](enterprise-memory.md) | Ontology & enterprise memory | 71 |
 | [`enterprise.md`](enterprise.md) | Enterprise | 123 |
 | [`evals.md`](evals.md) | Evals | 164 |
-| [`harnesses.md`](harnesses.md) | Harnesses | 153 |
+| [`harnesses.md`](harnesses.md) | Harnesses | 155 |
 | [`misc.md`](misc.md) | Misc | 56 |
 | [`prs-and-specs.md`](prs-and-specs.md) | PRs, plans & specs | 59 |
 | [`security.md`](security.md) | Security | 83 |
