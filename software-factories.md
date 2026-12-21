@@ -22,6 +22,7 @@
 - **Label-driven two-stage loop**: a cron takes one unclaimed `ready-for-spec` issue and opens a product + tech spec PR; once merged the label flips to `ready-for-agent` for the implementer automation. No match → do nothing [Warp-Loops](https://www.youtube.com/watch?v=gi0Lx6c84VE) (2026-06)
 - **Don't hand a loop a pre-planned dependency graph**: 6–7 agents on a waterfall ticket DAG both built the same shared ticket; "implement the next most important ticket" in a loop worked. Keeping up with ONE loop binds first [Ralph-Parsons](https://www.youtube.com/watch?v=2TLXsxkz0zI) (2026-05)
 - **Long-horizon ≠ long-running**: Arca's work spans ~10 days of handoffs. Agents register interest in signals ("wake me when Jane replies"), including human UI actions, with scheduled self-wake as fallback — "agents prompt people more than people prompt agents" [Arca-Singh](https://www.youtube.com/watch?v=oP2WLFpMoDY) (2026-10)
+- ...build it as ONE primitive: Cursor gives agents a single "subscribe" tool covering Slack posts, CI going red on a watched PR, and time of day, instead of a wake-up path per integration [Cursor-Katz](https://www.youtube.com/watch?v=7Y4sbZgBdnc) (2026-10)
 
 ## Fleets — parallel sessions & manager agents
 - **Sessions-per-developer rose in walls, each broken by removing the human as glue**: 1 → 2–3 parallel → always-on remote boxes with memory + schedules (10–20) → fixed assembly line (20–40) → orchestrator agent that unsticks/re-plans (50+) [Kiro-Clauson](https://www.youtube.com/watch?v=dhlpFrzDyoU) (2026-12)
