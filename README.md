@@ -4,7 +4,7 @@ A continuously-curated, public knowledge base on **building and using coding age
 
 The aim is to capture the *frontier* of agentic-coding practice: the parts that are too new or too practitioner-specific to be baked into a model's training data. Every claim links back to the talk or article it came from. Entries are added daily and pruned weekly so the base stays current rather than just growing.
 
-> Auto-generated and auto-updated. Last refreshed: **2026-12-21**.
+> Auto-generated and auto-updated. Last refreshed: **2026-12-22**.
 
 ## Topics
 
@@ -13,14 +13,14 @@ The aim is to capture the *frontier* of agentic-coding practice: the parts that 
 | [`archive.md`](archive.md) | Archive | 11 |
 | [`context.md`](context.md) | Agent context | 97 |
 | [`enterprise-memory.md`](enterprise-memory.md) | Ontology & enterprise memory | 71 |
-| [`enterprise.md`](enterprise.md) | Enterprise | 119 |
-| [`evals.md`](evals.md) | Evals | 168 |
+| [`enterprise.md`](enterprise.md) | Enterprise | 121 |
+| [`evals.md`](evals.md) | Evals | 171 |
 | [`harnesses.md`](harnesses.md) | Harnesses | 156 |
 | [`misc.md`](misc.md) | Misc | 56 |
 | [`prs-and-specs.md`](prs-and-specs.md) | PRs, plans & specs | 59 |
 | [`security.md`](security.md) | Security | 84 |
 | [`skills.md`](skills.md) | Skills | 105 |
-| [`software-factories.md`](software-factories.md) | Software factories | 119 |
+| [`software-factories.md`](software-factories.md) | Software factories | 121 |
 
 ## How to read an entry
 
@@ -33,6 +33,8 @@ This knowledge is distilled from publicly available material. Full credit and th
 - **The Pragmatic Engineer — Gergely Orosz** — <https://newsletter.pragmaticengineer.com>
 - **AI Engineer (@aiDotEngineer)** — <https://www.youtube.com/@aiDotEngineer>
 - **MLOps Community** — <https://mlops.community/>
+- **Latent Space** — <https://www.youtube.com/@LatentSpacePod>
+- **Mlst** — <https://www.youtube.com/@MachineLearningStreetTalk>
 
 Individual bullets also cite the specific speakers, teams, and companies featured in those talks (Cline, DeepMind, Sonar, WorkOS, Neo4j, and many more) — each links to the exact talk or essay it summarizes.
 
