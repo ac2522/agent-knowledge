@@ -25,3 +25,7 @@ Superseded, contradicted, or uncorroborated-after-3-months entries, kept for rec
 
 - “Accessibility work is agent-readiness” [Chrome-Agyemang](https://www.youtube.com/watch?v=ghJmWQCIHRM) (2026-06) — archived 2026-09: uncorroborated; a practitioner instead prescribed markdown files [Inth-Burns](https://www.youtube.com/watch?v=V_5bn4q-vAI) (2026-08).
 - July-2026 Vending-Bench/DeepSWE rankings [Andon-VendingBench](https://www.youtube.com/watch?v=cO8qC6HBuBg) [DeepSWE](https://www.youtube.com/watch?v=Yk87oUPVaxU) (2026-07) — archived 2026-08-23: decaying snapshots. Durable off-distribution regression and benchmark-design claims remain in misc.md and evals.md.
+
+## Software factories
+
+- 20–40 min mobile CI → per-iteration cloud VM booting <30s with a streamed simulator [Zayn-WF26](https://www.youtube.com/watch?v=htM02KMNZnk) (2026-07) — archived 2026-12-24: single low-confidence source, never corroborated. Spot-box and Mac-runner practice stays in software-factories.md.
